@@ -1,0 +1,160 @@
+/* Transaction History Styles */
+.history-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.history-card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.4s ease-out;
+}
+
+.history-card h2 {
+  color: #667eea;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.no-transactions {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+  font-size: 16px;
+}
+
+.transactions-table {
+  overflow-x: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 120px 100px 150px 100px 100px;
+  gap: 15px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 10px 10px 0 0;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 120px 100px 150px 100px 100px;
+  gap: 15px;
+  padding: 20px;
+  border-bottom: 1px solid #f0f0f0;
+  align-items: center;
+  font-size: 14px;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row:hover {
+  background: #f9f9f9;
+}
+
+.type {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.type.transfer {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.type.deposit {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.type.withdraw {
+  background: #ffe0b2;
+  color: #f57c00;
+}
+
+.amount {
+  font-weight: 600;
+  color: #333;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status.success {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.status.pending {
+  background: #fff3e0;
+  color: #f57f17;
+}
+
+.status.failed {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+.pagination-info {
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .history-container {
+    padding: 20px 15px;
+  }
+
+  .history-card {
+    padding: 20px;
+  }
+
+  .history-card h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .table-header {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .table-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
